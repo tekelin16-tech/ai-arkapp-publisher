@@ -1,0 +1,130 @@
+==============================================
+AI 學院自動發文系統開始執行
+時間：Tue Mar 17 11:49:05 AM CST 2026
+==============================================
+
+[步驟 1/3] 獲取今天主題並生成文章（3-5輪對立評價優化）...
+⚠️  今天沒有規劃的主題，使用預設主題生成...
+/usr/lib/python3/dist-packages/requests/__init__.py:109: RequestsDependencyWarning: urllib3 (2.6.3) or chardet (5.1.0)/charset_normalizer (3.0.1) doesn't match a supported version!
+  warnings.warn(
+============================================================
+AI 學院 - 系列文章生成
+============================================================
+
+📚 系列：ClawHub
+📝 第 2 篇
+💡 主題：OpenClaw Skill 測試與優化：確保穩定運行
+🏷️  關鍵字：AI, 技術
+
+⏳ 正在生成深度技術文章...
+⚠️  API 調用失敗 (401)，第 1 次嘗試，5 秒後重試...
+Traceback (most recent call last):
+  File "/home/claw/Desktop/ai-arkapp/自動發文/腳本/generate_article.py", line 385, in generate_article
+    response.raise_for_status()
+  File "/usr/lib/python3/dist-packages/requests/models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.moonshot.cn/v1/chat/completions
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/claw/Desktop/ai-arkapp/自動發文/腳本/generate_article.py", line 542, in <module>
+    main()
+  File "/home/claw/Desktop/ai-arkapp/自動發文/腳本/generate_article.py", line 523, in main
+    title, content = generate_article(topic_data['category'], topic_data['title'])
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claw/Desktop/ai-arkapp/自動發文/腳本/generate_article.py", line 394, in generate_article
+    time.sleep(retry_delay)
+    ^^^^
+NameError: name 'time' is not defined. Did you mean: 'title'?
+✅ 文章生成完成！
+
+[步驟 1.5] 在文章中間插入配圖（4張）...
+📸 已選擇 2 張圖片:
+   • batch_072_1072.png (Remote education technology)
+   • batch_056_1056.png (Smart security camera system)
+✅ 文章已更新: /home/claw/Desktop/ai-arkapp/自動發文/腳本/../草稿/20260317_103400_OpenClaw Skill 測試與優化_確保穩定運行.md
+📊 插入 2 張圖片
+✅ 圖片已插入文章中！
+
+[步驟 2/3] 從圖片庫選擇封面圖片...
+🎲 隨機選擇圖片: batch_017_1017.png
+📋 圖片主題: AI medical diagnosis assistant
+Traceback (most recent call last):
+  File "<stdin>", line 64, in <module>
+  File "/usr/lib/python3.11/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+           ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+✅ 圖片選擇完成！
+
+[步驟 3/3] 發佈到 WordPress...
+📄 草稿: /home/claw/Desktop/ai-arkapp/自動發文/腳本/../草稿/20260317_103400_OpenClaw Skill 測試與優化_確保穩定運行.md
+🖼️  精選圖: batch_056_1056.png
+📂 分類: AI新知
+📄 JSON 格式草稿
+============================================================
+🚀 AI 學院 - WordPress 發佈
+============================================================
+
+📝 標題: OpenClaw Skill 測試與優化：確保穩定運行
+📂 分類: AI新知
+🏷️  標籤: Skill, AI框架, pip, Python, Docker, 自動化, 開源, OpenClaw, 測試
+📊 狀態: publish
+
+🖼️  上傳特色圖片...
+⚠️  SSH 命令失敗: 
+❌ wp media import 失敗
+
+📂 分類: Ai 新知 (ID: 5)
+
+🏷️  檢查標籤...
+⚠️  SSH 命令失敗: 
+⚠️  SSH 命令失敗: 
+   ✨ 新建標籤: Skill
+⚠️  SSH 命令失敗: 
+⚠️  SSH 命令失敗: 
+   ✨ 新建標籤: AI框架
+⚠️  SSH 命令失敗: 
+⚠️  SSH 命令失敗: 
+   ✨ 新建標籤: pip
+⚠️  SSH 命令失敗: 
+⚠️  SSH 命令失敗: 
+   ✨ 新建標籤: Python
+⚠️  SSH 命令失敗: 
+⚠️  SSH 命令失敗: 
+   ✨ 新建標籤: Docker
+⚠️  SSH 命令失敗: 
+⚠️  SSH 命令失敗: 
+   ✨ 新建標籤: 自動化
+⚠️  SSH 命令失敗: 
+⚠️  SSH 命令失敗: 
+   ✨ 新建標籤: 開源
+⚠️  SSH 命令失敗: 
+⚠️  SSH 命令失敗: 
+   ✨ 新建標籤: OpenClaw
+⚠️  SSH 命令失敗: 
+⚠️  SSH 命令失敗: 
+   ✨ 新建標籤: 測試
+
+🚀 發佈文章...
+
+✅ 文章已發佈！
+   Post ID: 8523
+   🔗 URL: https://ai.arkapp.pw/openclaw-skill-%e6%b8%ac%e8%a9%a6%e8%88%87%e5%84%aa%e5%8c%96%ef%bc%9a%e7%a2%ba%e4%bf%9d%e7%a9%a9%e5%ae%9a%e9%81%8b%e8%a1%8c-2/
+
+🎉 發佈成功！Post ID: 8523
+✅ WordPress 發佈完成！
+
+==============================================
+✅ 所有步驟完成！
+時間：Tue Mar 17 11:49:28 AM CST 2026
+==============================================

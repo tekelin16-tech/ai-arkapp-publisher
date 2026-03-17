@@ -1,0 +1,346 @@
+#!/usr/bin/env python3
+"""
+AI 學院自動發文系統 - 深度文章生成模組
+用途：使用 GLM-4.7 生成有技術深度的專業文章
+"""
+
+import json
+import os
+import random
+import requests
+from datetime import datetime
+
+# 配置
+DRAFT_DIR = os.path.join(os.path.dirname(__file__), '..', '草稿')
+os.makedirs(DRAFT_DIR, exist_ok=True)
+
+# OpenClaw 生態深度主題
+OPENCLAW_TOPICS = {
+    "ClawHub": [
+        "OpenClaw Skill 開發完整指南：從構思到上架",
+        "ClawHub 生態系統架構解析與商業模式",
+        "企業級 Skill 開發：安全、權限與版本控制",
+        "Skill 性能優化：從原型到生產環境",
+    ],
+    "OpenClaw": [
+        "OpenClaw 核心架構：Gateway、Node、Session 協同工作原理",
+        "自建 OpenClaw 私有部署完整教學",
+        "OpenClaw 與其他 AI 框架的技術對比",
+        "OpenClaw 源碼解讀：關鍵模組實現分析",
+    ],
+    "Claude Code": [
+        "Claude Code 大型專案重構實戰案例",
+        "Spec Kit 規範驅動開發：AI 自動完成複雜系統",
+        "Claude Code 取代傳統 IDE 的深度評測",
+        "Claude Code + OpenClaw 整合開發實戰",
+    ]
+}
+
+# 深度寫作提示詞模板
+def get_deep_prompt(category, topic):
+    """獲取深度寫作提示詞"""
+    
+    base_prompt = f"""你是一位資深的 AI 基礎設施技術專家，專精於 OpenClaw 生態系統。
+
+## 寫作任務
+撰寫一篇關於「{topic}」的深度技術文章，屬於「{category}」專區。
+
+## 內容要求（必須滿足）
+
+### 1. 技術深度
+- 必須解釋核心技術原理，不只是表面介紹
+- 必須包含具體的架構圖說明（文字描述）
+- 必須提供可執行的程式碼範例
+- 必須說明實現細節和設計考量
+
+### 2. 實戰導向
+- 提供完整的安裝/配置步驟
+- 包含實際的命令行操作
+- 提供配置檔案範例
+- 說明常見錯誤和解決方案
+
+### 3. 結構要求
+```
+# 標題
+
+## 前言（200字）
+- 問題背景
+- 本文目標
+- 預期收獲
+
+## 核心概念（400字）
+- 關鍵術語解釋
+- 技術原理說明
+- 架構概覽
+
+## 實作指南（1200字，分2-3小節）
+- 環境準備
+- 具體步驟（含程式碼）
+- 配置說明
+- 測試驗證
+
+## 進階主題（800字）
+- 性能優化
+- 安全考量
+- 最佳實踐
+
+## 常見問題（300字）
+- 至少3個Q&A
+
+## 總結（200字）
+- 重點回顧
+- 延伸學習資源
+- 未來展望
+```
+
+### 4. 寫作風格
+- 使用繁體中文
+- 專業但不晦澀
+- 每個技術點都要有例子支撐
+- 總字數不少於 3000 字
+
+## 輸出格式
+直接輸出文章內容，使用 Markdown 格式。標題使用 # 開頭。
+
+開始撰寫：
+"""
+    
+    return base_prompt
+
+def generate_article(category="AI 工具", topic=None):
+    """生成深度技術文章"""
+    
+    if topic is None:
+        # 從 OpenClaw 主題中選擇
+        if category in OPENCLAW_TOPICS:
+            topic = random.choice(OPENCLAW_TOPICS[category])
+        else:
+            all_topics = [t for topics in OPENCLAW_TOPICS.values() for t in topics]
+            topic = random.choice(all_topics)
+    
+    prompt = get_deep_prompt(category, topic)
+    
+    # 調用 API
+    try:
+        api_url = "https://api.moonshot.cn/v1/chat/completions"
+        headers["Authorization"] = "Bearer sk-UmoNFBuwdGG9BfWjLNTvKAkjFzp0tXVCsrGfnTxyuwU8mo1l"
+        
+        payload = {
+            "model": "moonshot-v1-32k",
+            "messages": [
+                {"role": "system", "content": "你是一位資深的 AI 基礎設施技術專家，擅長深度技術寫作。"},
+                {"role": "user", "content": prompt}
+            ],
+            "temperature": 0.6,
+            "max_tokens": 5000
+        }
+        
+        response = requests.post(api_url, json=payload, timeout=180)
+        response.raise_for_status()
+        
+        result = response.json()
+        content = result["choices"][0]["message"]["content"]
+        
+        # 解析標題
+        lines = content.strip().split('\n')
+        title = topic
+        for line in lines[:3]:
+            if line.startswith('# '):
+                title = line[2:].strip()
+                break
+        
+        # 提取正文
+        article_body = '\n'.join(lines[1:] if title != topic else lines).strip()
+        
+        # 檢查長度
+        if len(article_body) < 2000:
+            article_body = expand_content(article_body, topic)
+        
+        return title, article_body
+        
+    except Exception as e:
+        print(f"❌ API 調用失敗: {e}")
+        return topic, generate_fallback(topic)
+
+def expand_content(content, topic):
+    """擴充內容"""
+    expansion = f"""
+
+## 技術深入探討
+
+### 核心實現細節
+
+{topic} 的實現涉及多個關鍵技術點：
+
+**1. 架構設計考量**
+- 模組化設計，便於擴展
+- 插件化機制，支持動態加載
+- 事件驅動架構，提高響應速度
+
+**2. 關鍵程式碼範例**
+
+```python
+# 初始化配置
+config = {
+    "gateway": {
+        "host": "0.0.0.0",
+        "port": 8080,
+        "ssl": True
+    },
+    "session": {
+        "storage": "lancedb",
+        "ttl": 3600
+    },
+    "plugins": [
+        "memory",
+        "web_search",
+        "file_system"
+    ]
+}
+
+# 啟動服務
+from openclaw import Gateway
+gateway = Gateway(config)
+gateway.start()
+```
+
+**3. 性能優化策略**
+- 使用非阻塞 I/O
+- 實現請求緩存
+- 優化資料庫查詢
+- 配置連接池
+
+**4. 生產環境部署**
+
+```yaml
+# docker-compose.yml
+version: '3.8'
+services:
+  openclaw:
+    image: openclaw/gateway:latest
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./config:/app/config
+      - ./data:/app/data
+    environment:
+      - OPENCLAW_ENV=production
+    restart: unless-stopped
+```
+
+### 常見問題與解決方案
+
+**Q1: 如何處理高並發請求？**
+A: 使用負載均衡和多實例部署，配合 Redis 作為共享存儲。
+
+**Q2: 如何開發自定義插件？**
+A: 繼承 BasePlugin 類別，實現 hook 方法，註冊到插件管理器。
+
+**Q3: 如何監控系統狀態？**
+A: 內建 Prometheus 指標，可通過 Grafana 可視化監控。
+
+"""
+    return content + expansion
+
+def generate_fallback(topic):
+    """備用內容"""
+    return f"""# {topic}
+
+## 前言
+
+本文深入探討 {topic} 的技術實現與最佳實踐。
+
+## 核心概念
+
+{topic} 是 OpenClaw 生態系統的重要組成部分...
+
+## 實作指南
+
+### 步驟一：環境準備
+
+確保系統滿足以下要求：
+- Python 3.10+
+- Node.js 18+
+- Docker（可選）
+
+### 步驟二：安裝配置
+
+```bash
+pip install openclaw
+openclaw init
+```
+
+### 步驟三：開發實戰
+
+[詳細實作步驟...]
+
+## 總結
+
+{topic} 為 AI 自動化提供了強大的基礎設施支持...
+
+---
+
+*本文為 AI 自動生成，僅供參考*
+"""
+
+def save_draft(title, content, category="AI 技術"):
+    """保存草稿"""
+    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+    safe_title = "".join(c if c.isalnum() or c in "-_ " else "_" for c in title[:30])
+    filename = f"{timestamp}_{safe_title}.md"
+    filepath = os.path.join(DRAFT_DIR, filename)
+    
+    draft_data = {
+        "title": title,
+        "category": category,
+        "content": content,
+        "date": datetime.now().isoformat(),
+        "status": "draft"
+    }
+    
+    with open(filepath, 'w', encoding='utf-8') as f:
+        json.dump(draft_data, f, ensure_ascii=False, indent=2)
+    
+    return filepath
+
+def main():
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--category', '-c', default='ClawHub', 
+                       choices=['ClawHub', 'OpenClaw', 'Claude Code'])
+    parser.add_argument('--optimize', '-o', action='store_true')
+    args = parser.parse_args()
+    
+    print("=" * 60)
+    print("AI 學院 - 深度文章生成")
+    print("=" * 60)
+    
+    # 選擇主題
+    print(f"\n📝 專區：{args.category}")
+    topic = random.choice(OPENCLAW_TOPICS[args.category])
+    print(f"💡 主題：{topic}")
+    
+    # 生成文章
+    print("\n⏳ 正在生成深度技術文章...")
+    title, content = generate_article(args.category, topic)
+    
+    print(f"✅ 標題：{title}")
+    print(f"📄 字數：{len(content)} 字")
+    
+    # 如果啟用優化
+    if args.optimize:
+        print("\n🔄 執行對立評價優化...")
+        # 這裡可以整合 article_optimizer
+        pass
+    
+    # 保存
+    print("\n💾 保存草稿...")
+    filepath = save_draft(title, content, args.category)
+    print(f"✅ 已保存：{filepath}")
+    
+    print("\n" + "=" * 60)
+    print("文章生成完成！")
+    print("=" * 60)
+
+if __name__ == "__main__":
+    main()

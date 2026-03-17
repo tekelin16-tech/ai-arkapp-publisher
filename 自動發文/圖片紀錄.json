@@ -1,0 +1,806 @@
+{
+  "images": [
+    {
+      "index": 0,
+      "topic": "AI chatbot assistant with friendly interface",
+      "filename": "batch_000_1000.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_000_1000.png",
+      "seed": 1000,
+      "generated_at": "2026-03-15T20:08:04.415887"
+    },
+    {
+      "index": 1,
+      "topic": "Machine learning neural network visualization",
+      "filename": "batch_001_1001.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_001_1001.png",
+      "seed": 1001,
+      "generated_at": "2026-03-15T20:08:07.467230"
+    },
+    {
+      "index": 2,
+      "topic": "AI image generation interface",
+      "filename": "batch_002_1002.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_002_1002.png",
+      "seed": 1002,
+      "generated_at": "2026-03-15T20:08:10.517213"
+    },
+    {
+      "index": 3,
+      "topic": "Natural language processing concept",
+      "filename": "batch_003_1003.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_003_1003.png",
+      "seed": 1003,
+      "generated_at": "2026-03-15T20:08:13.532829"
+    },
+    {
+      "index": 4,
+      "topic": "AI code assistant for developers",
+      "filename": "batch_004_1004.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_004_1004.png",
+      "seed": 1004,
+      "generated_at": "2026-03-15T20:08:16.518666"
+    },
+    {
+      "index": 5,
+      "topic": "Voice recognition AI technology",
+      "filename": "batch_005_1005.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_005_1005.png",
+      "seed": 1005,
+      "generated_at": "2026-03-15T20:08:19.501995"
+    },
+    {
+      "index": 6,
+      "topic": "AI video editing software interface",
+      "filename": "batch_006_1006.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_006_1006.png",
+      "seed": 1006,
+      "generated_at": "2026-03-15T20:08:22.497682"
+    },
+    {
+      "index": 7,
+      "topic": "Smart home AI automation system",
+      "filename": "batch_007_1007.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_007_1007.png",
+      "seed": 1007,
+      "generated_at": "2026-03-15T20:08:25.567522"
+    },
+    {
+      "index": 8,
+      "topic": "AI music composition software",
+      "filename": "batch_008_1008.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_008_1008.png",
+      "seed": 1008,
+      "generated_at": "2026-03-15T20:08:28.579177"
+    },
+    {
+      "index": 9,
+      "topic": "AI data analytics dashboard",
+      "filename": "batch_009_1009.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_009_1009.png",
+      "seed": 1009,
+      "generated_at": "2026-03-15T20:08:31.573896"
+    },
+    {
+      "index": 10,
+      "topic": "AI translation technology concept",
+      "filename": "batch_010_1010.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_010_1010.png",
+      "seed": 1010,
+      "generated_at": "2026-03-15T20:08:34.642940"
+    },
+    {
+      "index": 11,
+      "topic": "AI-powered search engine",
+      "filename": "batch_011_1011.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_011_1011.png",
+      "seed": 1011,
+      "generated_at": "2026-03-15T20:08:37.654793"
+    },
+    {
+      "index": 12,
+      "topic": "AI content writing assistant",
+      "filename": "batch_012_1012.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_012_1012.png",
+      "seed": 1012,
+      "generated_at": "2026-03-15T20:08:40.650870"
+    },
+    {
+      "index": 13,
+      "topic": "AI customer service chatbot",
+      "filename": "batch_013_1013.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_013_1013.png",
+      "seed": 1013,
+      "generated_at": "2026-03-15T20:08:43.746892"
+    },
+    {
+      "index": 15,
+      "topic": "AI facial recognition technology",
+      "filename": "batch_015_1015.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_015_1015.png",
+      "seed": 1015,
+      "generated_at": "2026-03-15T20:08:46.894455"
+    },
+    {
+      "index": 16,
+      "topic": "AI autonomous driving system",
+      "filename": "batch_016_1016.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_016_1016.png",
+      "seed": 1016,
+      "generated_at": "2026-03-15T20:08:49.928055"
+    },
+    {
+      "index": 17,
+      "topic": "AI medical diagnosis assistant",
+      "filename": "batch_017_1017.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_017_1017.png",
+      "seed": 1017,
+      "generated_at": "2026-03-15T20:08:52.896357"
+    },
+    {
+      "index": 14,
+      "topic": "AI recommendation system",
+      "filename": "batch_014_1014.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_014_1014.png",
+      "seed": 1014,
+      "generated_at": "2026-03-15T20:08:55.745924"
+    },
+    {
+      "index": 18,
+      "topic": "AI financial trading algorithm",
+      "filename": "batch_018_1018.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_018_1018.png",
+      "seed": 1018,
+      "generated_at": "2026-03-15T20:08:56.257696"
+    },
+    {
+      "index": 19,
+      "topic": "AI cybersecurity protection system",
+      "filename": "batch_019_1019.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_019_1019.png",
+      "seed": 1019,
+      "generated_at": "2026-03-15T20:08:56.769694"
+    },
+    {
+      "index": 21,
+      "topic": "Quantum computer processor",
+      "filename": "batch_021_1021.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_021_1021.png",
+      "seed": 1021,
+      "generated_at": "2026-03-15T20:08:59.961783"
+    },
+    {
+      "index": 20,
+      "topic": "Futuristic city with flying cars",
+      "filename": "batch_020_1020.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_020_1020.png",
+      "seed": 1020,
+      "generated_at": "2026-03-15T20:09:02.889911"
+    },
+    {
+      "index": 22,
+      "topic": "Blockchain technology network",
+      "filename": "batch_022_1022.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_022_1022.png",
+      "seed": 1022,
+      "generated_at": "2026-03-15T20:09:03.439736"
+    },
+    {
+      "index": 23,
+      "topic": "Virtual reality headset experience",
+      "filename": "batch_023_1023.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_023_1023.png",
+      "seed": 1023,
+      "generated_at": "2026-03-15T20:09:03.978227"
+    },
+    {
+      "index": 25,
+      "topic": "5G network tower infrastructure",
+      "filename": "batch_025_1025.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_025_1025.png",
+      "seed": 1025,
+      "generated_at": "2026-03-15T20:09:07.275257"
+    },
+    {
+      "index": 24,
+      "topic": "Augmented reality glasses interface",
+      "filename": "batch_024_1024.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_024_1024.png",
+      "seed": 1024,
+      "generated_at": "2026-03-15T20:09:10.133974"
+    },
+    {
+      "index": 26,
+      "topic": "Internet of Things smart devices",
+      "filename": "batch_026_1026.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_026_1026.png",
+      "seed": 1026,
+      "generated_at": "2026-03-15T20:09:10.653028"
+    },
+    {
+      "index": 27,
+      "topic": "Cloud computing data center",
+      "filename": "batch_027_1027.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_027_1027.png",
+      "seed": 1027,
+      "generated_at": "2026-03-15T20:09:11.174232"
+    },
+    {
+      "index": 28,
+      "topic": "Edge computing architecture",
+      "filename": "batch_028_1028.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_028_1028.png",
+      "seed": 1028,
+      "generated_at": "2026-03-15T20:09:14.186523"
+    },
+    {
+      "index": 29,
+      "topic": "Digital twin technology concept",
+      "filename": "batch_029_1029.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_029_1029.png",
+      "seed": 1029,
+      "generated_at": "2026-03-15T20:09:14.719708"
+    },
+    {
+      "index": 30,
+      "topic": "Metaverse virtual world",
+      "filename": "batch_030_1030.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_030_1030.png",
+      "seed": 1030,
+      "generated_at": "2026-03-15T20:09:17.815892"
+    },
+    {
+      "index": 31,
+      "topic": "Web3 decentralized internet",
+      "filename": "batch_031_1031.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_031_1031.png",
+      "seed": 1031,
+      "generated_at": "2026-03-15T20:09:18.314714"
+    },
+    {
+      "index": 32,
+      "topic": "NFT digital art marketplace",
+      "filename": "batch_032_1032.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_032_1032.png",
+      "seed": 1032,
+      "generated_at": "2026-03-15T20:09:21.434427"
+    },
+    {
+      "index": 33,
+      "topic": "Cryptocurrency mining farm",
+      "filename": "batch_033_1033.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_033_1033.png",
+      "seed": 1033,
+      "generated_at": "2026-03-15T20:09:22.015145"
+    },
+    {
+      "index": 34,
+      "topic": "Smart contract blockchain",
+      "filename": "batch_034_1034.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_034_1034.png",
+      "seed": 1034,
+      "generated_at": "2026-03-15T20:09:25.014632"
+    },
+    {
+      "index": 35,
+      "topic": "Decentralized finance DeFi",
+      "filename": "batch_035_1035.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_035_1035.png",
+      "seed": 1035,
+      "generated_at": "2026-03-15T20:09:25.529419"
+    },
+    {
+      "index": 36,
+      "topic": "Green technology renewable energy",
+      "filename": "batch_036_1036.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_036_1036.png",
+      "seed": 1036,
+      "generated_at": "2026-03-15T20:09:28.596041"
+    },
+    {
+      "index": 37,
+      "topic": "Electric vehicle charging station",
+      "filename": "batch_037_1037.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_037_1037.png",
+      "seed": 1037,
+      "generated_at": "2026-03-15T20:09:29.174331"
+    },
+    {
+      "index": 38,
+      "topic": "Space exploration rocket launch",
+      "filename": "batch_038_1038.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_038_1038.png",
+      "seed": 1038,
+      "generated_at": "2026-03-15T20:09:29.691834"
+    },
+    {
+      "index": 39,
+      "topic": "Satellite communication network",
+      "filename": "batch_039_1039.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_039_1039.png",
+      "seed": 1039,
+      "generated_at": "2026-03-15T20:09:32.716376"
+    },
+    {
+      "index": 40,
+      "topic": "Smart home living room automation",
+      "filename": "batch_040_1040.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_040_1040.png",
+      "seed": 1040,
+      "generated_at": "2026-03-15T20:09:33.308887"
+    },
+    {
+      "index": 41,
+      "topic": "Robot vacuum cleaner working",
+      "filename": "batch_041_1041.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_041_1041.png",
+      "seed": 1041,
+      "generated_at": "2026-03-15T20:09:36.302352"
+    },
+    {
+      "index": 42,
+      "topic": "Smart kitchen with AI cooking",
+      "filename": "batch_042_1042.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_042_1042.png",
+      "seed": 1042,
+      "generated_at": "2026-03-15T20:09:36.856600"
+    },
+    {
+      "index": 43,
+      "topic": "Wearable fitness tracker device",
+      "filename": "batch_043_1043.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_043_1043.png",
+      "seed": 1043,
+      "generated_at": "2026-03-15T20:09:39.845125"
+    },
+    {
+      "index": 44,
+      "topic": "Smartwatch with health monitoring",
+      "filename": "batch_044_1044.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_044_1044.png",
+      "seed": 1044,
+      "generated_at": "2026-03-15T20:09:40.356227"
+    },
+    {
+      "index": 45,
+      "topic": "Wireless earbuds with AI assistant",
+      "filename": "batch_045_1045.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_045_1045.png",
+      "seed": 1045,
+      "generated_at": "2026-03-15T20:09:43.380942"
+    },
+    {
+      "index": 46,
+      "topic": "Smart mirror with display",
+      "filename": "batch_046_1046.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_046_1046.png",
+      "seed": 1046,
+      "generated_at": "2026-03-15T20:09:43.887432"
+    },
+    {
+      "index": 47,
+      "topic": "Digital art frame on wall",
+      "filename": "batch_047_1047.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_047_1047.png",
+      "seed": 1047,
+      "generated_at": "2026-03-15T20:09:46.916028"
+    },
+    {
+      "index": 48,
+      "topic": "Smart doorbell with camera",
+      "filename": "batch_048_1048.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_048_1048.png",
+      "seed": 1048,
+      "generated_at": "2026-03-15T20:09:47.430934"
+    },
+    {
+      "index": 49,
+      "topic": "Robot lawn mower working",
+      "filename": "batch_049_1049.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_049_1049.png",
+      "seed": 1049,
+      "generated_at": "2026-03-15T20:09:50.436858"
+    },
+    {
+      "index": 50,
+      "topic": "Smart thermostat control",
+      "filename": "batch_050_1050.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_050_1050.png",
+      "seed": 1050,
+      "generated_at": "2026-03-15T20:09:50.949679"
+    },
+    {
+      "index": 51,
+      "topic": "Intelligent lighting system",
+      "filename": "batch_051_1051.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_051_1051.png",
+      "seed": 1051,
+      "generated_at": "2026-03-15T20:09:53.988348"
+    },
+    {
+      "index": 52,
+      "topic": "Smart refrigerator with screen",
+      "filename": "batch_052_1052.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_052_1052.png",
+      "seed": 1052,
+      "generated_at": "2026-03-15T20:09:54.509632"
+    },
+    {
+      "index": 53,
+      "topic": "Robot pet companion",
+      "filename": "batch_053_1053.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_053_1053.png",
+      "seed": 1053,
+      "generated_at": "2026-03-15T20:09:57.531710"
+    },
+    {
+      "index": 54,
+      "topic": "Smart bed with sleep tracking",
+      "filename": "batch_054_1054.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_054_1054.png",
+      "seed": 1054,
+      "generated_at": "2026-03-15T20:09:58.058814"
+    },
+    {
+      "index": 55,
+      "topic": "Digital assistant speaker",
+      "filename": "batch_055_1055.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_055_1055.png",
+      "seed": 1055,
+      "generated_at": "2026-03-15T20:09:58.572346"
+    },
+    {
+      "index": 56,
+      "topic": "Smart security camera system",
+      "filename": "batch_056_1056.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_056_1056.png",
+      "seed": 1056,
+      "generated_at": "2026-03-15T20:10:01.604853"
+    },
+    {
+      "index": 57,
+      "topic": "Automated window blinds",
+      "filename": "batch_057_1057.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_057_1057.png",
+      "seed": 1057,
+      "generated_at": "2026-03-15T20:10:02.139059"
+    },
+    {
+      "index": 58,
+      "topic": "Smart sprinkler system",
+      "filename": "batch_058_1058.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_058_1058.png",
+      "seed": 1058,
+      "generated_at": "2026-03-15T20:10:05.304278"
+    },
+    {
+      "index": 59,
+      "topic": "Wireless charging station",
+      "filename": "batch_059_1059.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_059_1059.png",
+      "seed": 1059,
+      "generated_at": "2026-03-15T20:10:08.284681"
+    },
+    {
+      "index": 60,
+      "topic": "Online learning platform interface",
+      "filename": "batch_060_1060.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_060_1060.png",
+      "seed": 1060,
+      "generated_at": "2026-03-15T20:10:08.817534"
+    },
+    {
+      "index": 61,
+      "topic": "Virtual classroom with students",
+      "filename": "batch_061_1061.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_061_1061.png",
+      "seed": 1061,
+      "generated_at": "2026-03-15T20:10:11.817768"
+    },
+    {
+      "index": 62,
+      "topic": "AI tutor helping student",
+      "filename": "batch_062_1062.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_062_1062.png",
+      "seed": 1062,
+      "generated_at": "2026-03-15T20:10:12.343289"
+    },
+    {
+      "index": 63,
+      "topic": "Interactive whiteboard technology",
+      "filename": "batch_063_1063.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_063_1063.png",
+      "seed": 1063,
+      "generated_at": "2026-03-15T20:10:12.868415"
+    },
+    {
+      "index": 64,
+      "topic": "Digital textbook on tablet",
+      "filename": "batch_064_1064.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_064_1064.png",
+      "seed": 1064,
+      "generated_at": "2026-03-15T20:10:15.914464"
+    },
+    {
+      "index": 65,
+      "topic": "Language learning app interface",
+      "filename": "batch_065_1065.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_065_1065.png",
+      "seed": 1065,
+      "generated_at": "2026-03-15T20:10:16.413646"
+    },
+    {
+      "index": 66,
+      "topic": "Coding education for kids",
+      "filename": "batch_066_1066.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_066_1066.png",
+      "seed": 1066,
+      "generated_at": "2026-03-15T20:10:19.429132"
+    },
+    {
+      "index": 67,
+      "topic": "STEM robotics kit",
+      "filename": "batch_067_1067.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_067_1067.png",
+      "seed": 1067,
+      "generated_at": "2026-03-15T20:10:20.021888"
+    },
+    {
+      "index": 68,
+      "topic": "Virtual science laboratory",
+      "filename": "batch_068_1068.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_068_1068.png",
+      "seed": 1068,
+      "generated_at": "2026-03-15T20:10:23.034068"
+    },
+    {
+      "index": 69,
+      "topic": "3D modeling education software",
+      "filename": "batch_069_1069.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_069_1069.png",
+      "seed": 1069,
+      "generated_at": "2026-03-15T20:10:23.610577"
+    },
+    {
+      "index": 70,
+      "topic": "Gamified learning platform",
+      "filename": "batch_070_1070.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_070_1070.png",
+      "seed": 1070,
+      "generated_at": "2026-03-15T20:10:26.672599"
+    },
+    {
+      "index": 71,
+      "topic": "Personalized learning dashboard",
+      "filename": "batch_071_1071.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_071_1071.png",
+      "seed": 1071,
+      "generated_at": "2026-03-15T20:10:27.256649"
+    },
+    {
+      "index": 72,
+      "topic": "Remote education technology",
+      "filename": "batch_072_1072.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_072_1072.png",
+      "seed": 1072,
+      "generated_at": "2026-03-15T20:10:30.281871"
+    },
+    {
+      "index": 73,
+      "topic": "Digital library with e-books",
+      "filename": "batch_073_1073.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_073_1073.png",
+      "seed": 1073,
+      "generated_at": "2026-03-15T20:10:30.853706"
+    },
+    {
+      "index": 74,
+      "topic": "AI essay grading system",
+      "filename": "batch_074_1074.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_074_1074.png",
+      "seed": 1074,
+      "generated_at": "2026-03-15T20:10:31.450992"
+    },
+    {
+      "index": 75,
+      "topic": "Smart study planner app",
+      "filename": "batch_075_1075.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_075_1075.png",
+      "seed": 1075,
+      "generated_at": "2026-03-15T20:10:34.459488"
+    },
+    {
+      "index": 76,
+      "topic": "Virtual reality field trip",
+      "filename": "batch_076_1076.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_076_1076.png",
+      "seed": 1076,
+      "generated_at": "2026-03-15T20:10:35.043883"
+    },
+    {
+      "index": 77,
+      "topic": "Collaborative online workspace",
+      "filename": "batch_077_1077.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_077_1077.png",
+      "seed": 1077,
+      "generated_at": "2026-03-15T20:10:38.065655"
+    },
+    {
+      "index": 78,
+      "topic": "Digital note-taking application",
+      "filename": "batch_078_1078.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_078_1078.png",
+      "seed": 1078,
+      "generated_at": "2026-03-15T20:10:38.577517"
+    },
+    {
+      "index": 79,
+      "topic": "Educational video platform",
+      "filename": "batch_079_1079.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_079_1079.png",
+      "seed": 1079,
+      "generated_at": "2026-03-15T20:10:41.595764"
+    },
+    {
+      "index": 80,
+      "topic": "Graphic design software interface",
+      "filename": "batch_080_1080.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_080_1080.png",
+      "seed": 1080,
+      "generated_at": "2026-03-15T20:10:42.185420"
+    },
+    {
+      "index": 81,
+      "topic": "3D rendering of modern architecture",
+      "filename": "batch_081_1081.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_081_1081.png",
+      "seed": 1081,
+      "generated_at": "2026-03-15T20:10:45.194065"
+    },
+    {
+      "index": 82,
+      "topic": "UI UX design wireframe",
+      "filename": "batch_082_1082.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_082_1082.png",
+      "seed": 1082,
+      "generated_at": "2026-03-15T20:10:45.716576"
+    },
+    {
+      "index": 83,
+      "topic": "Logo design creation process",
+      "filename": "batch_083_1083.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_083_1083.png",
+      "seed": 1083,
+      "generated_at": "2026-03-15T20:10:48.717806"
+    },
+    {
+      "index": 84,
+      "topic": "Typography and font design",
+      "filename": "batch_084_1084.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_084_1084.png",
+      "seed": 1084,
+      "generated_at": "2026-03-15T20:10:49.308469"
+    },
+    {
+      "index": 85,
+      "topic": "Color palette selection tool",
+      "filename": "batch_085_1085.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_085_1085.png",
+      "seed": 1085,
+      "generated_at": "2026-03-15T20:10:49.889763"
+    },
+    {
+      "index": 86,
+      "topic": "Photo editing software workspace",
+      "filename": "batch_086_1086.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_086_1086.png",
+      "seed": 1086,
+      "generated_at": "2026-03-15T20:10:52.920820"
+    },
+    {
+      "index": 87,
+      "topic": "Video production timeline",
+      "filename": "batch_087_1087.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_087_1087.png",
+      "seed": 1087,
+      "generated_at": "2026-03-15T20:10:53.443702"
+    },
+    {
+      "index": 88,
+      "topic": "Animation keyframe editing",
+      "filename": "batch_088_1088.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_088_1088.png",
+      "seed": 1088,
+      "generated_at": "2026-03-15T20:10:56.485525"
+    },
+    {
+      "index": 89,
+      "topic": "Motion graphics design",
+      "filename": "batch_089_1089.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_089_1089.png",
+      "seed": 1089,
+      "generated_at": "2026-03-15T20:10:57.064206"
+    },
+    {
+      "index": 90,
+      "topic": "Brand identity design concept",
+      "filename": "batch_090_1090.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_090_1090.png",
+      "seed": 1090,
+      "generated_at": "2026-03-15T20:11:00.094069"
+    },
+    {
+      "index": 91,
+      "topic": "Packaging design mockup",
+      "filename": "batch_091_1091.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_091_1091.png",
+      "seed": 1091,
+      "generated_at": "2026-03-15T20:11:00.611327"
+    },
+    {
+      "index": 92,
+      "topic": "Website design template",
+      "filename": "batch_092_1092.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_092_1092.png",
+      "seed": 1092,
+      "generated_at": "2026-03-15T20:11:04.857447"
+    },
+    {
+      "index": 93,
+      "topic": "Mobile app interface design",
+      "filename": "batch_093_1093.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_093_1093.png",
+      "seed": 1093,
+      "generated_at": "2026-03-15T20:11:05.386118"
+    },
+    {
+      "index": 94,
+      "topic": "Icon design set collection",
+      "filename": "batch_094_1094.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_094_1094.png",
+      "seed": 1094,
+      "generated_at": "2026-03-15T20:11:05.860976"
+    },
+    {
+      "index": 95,
+      "topic": "Infographic data visualization",
+      "filename": "batch_095_1095.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_095_1095.png",
+      "seed": 1095,
+      "generated_at": "2026-03-15T20:11:11.469877"
+    },
+    {
+      "index": 96,
+      "topic": "Social media post template",
+      "filename": "batch_096_1096.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_096_1096.png",
+      "seed": 1096,
+      "generated_at": "2026-03-15T20:11:12.052508"
+    },
+    {
+      "index": 97,
+      "topic": "Presentation slide design",
+      "filename": "batch_097_1097.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_097_1097.png",
+      "seed": 1097,
+      "generated_at": "2026-03-15T20:11:12.622207"
+    },
+    {
+      "index": 98,
+      "topic": "Business card design layout",
+      "filename": "batch_098_1098.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_098_1098.png",
+      "seed": 1098,
+      "generated_at": "2026-03-15T20:11:18.519389"
+    },
+    {
+      "index": 99,
+      "topic": "Poster design with typography",
+      "filename": "batch_099_1099.png",
+      "filepath": "/home/claw/Desktop/ai-arkapp/自動發文/腳本/../圖片庫/batch_099_1099.png",
+      "seed": 1099,
+      "generated_at": "2026-03-15T20:11:19.149218"
+    }
+  ],
+  "total_generated": 100,
+  "created_at": "2026-03-15T20:06:54.754942"
+}

@@ -1,0 +1,340 @@
+{
+  "plans": [
+    {
+      "created_at": "2026-03-15T20:35:07.199247",
+      "week_start": "2026-03-16",
+      "week_end": "2026-03-22",
+      "status": "planned",
+      "articles": [
+        {
+          "day": 1,
+          "date": "2026-03-16",
+          "weekday": "一",
+          "category": "AI工具",
+          "topic": "ChatGPT-5 新功能完整解析",
+          "status": "pending",
+          "image_used": null,
+          "published_at": null
+        },
+        {
+          "day": 2,
+          "date": "2026-03-17",
+          "weekday": "二",
+          "category": "AI趨勢",
+          "topic": "2025年AI產業趨勢預測",
+          "status": "pending",
+          "image_used": null,
+          "published_at": null
+        },
+        {
+          "day": 3,
+          "date": "2026-03-18",
+          "weekday": "三",
+          "category": "AI教學",
+          "topic": "零基礎學習Prompt Engineering",
+          "status": "pending",
+          "image_used": null,
+          "published_at": null
+        },
+        {
+          "day": 4,
+          "date": "2026-03-19",
+          "weekday": "四",
+          "category": "AI應用",
+          "topic": "AI在醫療診斷的應用",
+          "status": "pending",
+          "image_used": null,
+          "published_at": null
+        },
+        {
+          "day": 5,
+          "date": "2026-03-20",
+          "weekday": "五",
+          "category": "AI工具",
+          "topic": "Claude 4.5 實測：程式開發神器",
+          "status": "pending",
+          "image_used": null,
+          "published_at": null
+        },
+        {
+          "day": 6,
+          "date": "2026-03-21",
+          "weekday": "六",
+          "category": "AI趨勢",
+          "topic": "Agentic AI 代理型人工智慧",
+          "status": "pending",
+          "image_used": null,
+          "published_at": null
+        },
+        {
+          "day": 7,
+          "date": "2026-03-22",
+          "weekday": "日",
+          "category": "AI教學",
+          "topic": "Python AI開發入門",
+          "status": "pending",
+          "image_used": null,
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "created_at": "2026-03-15T20:43:58.050050",
+      "week_start": "2026-03-16",
+      "week_end": "2026-03-22",
+      "status": "planned",
+      "seo_optimized": true,
+      "articles": [
+        {
+          "day": 1,
+          "date": "2026-03-16",
+          "weekday": "一",
+          "category": "趨勢分析",
+          "title": "2025年AI產業趨勢預測：這5個領域將爆發成長",
+          "keywords": [
+            "AI趨勢",
+            "2025",
+            "產業分析"
+          ],
+          "search_volume": "高",
+          "seo_score": 65,
+          "status": "pending",
+          "image_used": null,
+          "published_at": null,
+          "wordpress_id": null
+        },
+        {
+          "day": 2,
+          "date": "2026-03-17",
+          "weekday": "二",
+          "category": "教學導向",
+          "title": "ChatGPT提示詞大全：50個實用指令模板",
+          "keywords": [
+            "ChatGPT",
+            "提示詞",
+            "模板"
+          ],
+          "search_volume": "中",
+          "seo_score": 55,
+          "status": "pending",
+          "image_used": null,
+          "published_at": null,
+          "wordpress_id": null
+        },
+        {
+          "day": 3,
+          "date": "2026-03-18",
+          "weekday": "三",
+          "category": "教學導向",
+          "title": "零基礎學習Prompt Engineering：10個實用技巧",
+          "keywords": [
+            "Prompt",
+            "AI教學",
+            "技巧"
+          ],
+          "search_volume": "中",
+          "seo_score": 55,
+          "status": "pending",
+          "image_used": null,
+          "published_at": null,
+          "wordpress_id": null
+        },
+        {
+          "day": 4,
+          "date": "2026-03-19",
+          "weekday": "四",
+          "category": "教學導向",
+          "title": "AI圖片生成完全指南：Stable Diffusion vs Midjourney",
+          "keywords": [
+            "AI圖片",
+            "Stable Diffusion",
+            "比較"
+          ],
+          "search_volume": "中",
+          "seo_score": 55,
+          "status": "pending",
+          "image_used": null,
+          "published_at": null,
+          "wordpress_id": null
+        },
+        {
+          "day": 5,
+          "date": "2026-03-20",
+          "weekday": "五",
+          "category": "工具比較",
+          "title": "ChatGPT vs Claude vs Gemini：2025年最強AI助手比較",
+          "keywords": [
+            "AI比較",
+            "ChatGPT",
+            "Claude",
+            "Gemini"
+          ],
+          "search_volume": "高",
+          "seo_score": 70,
+          "status": "pending",
+          "image_used": null,
+          "published_at": null,
+          "wordpress_id": null
+        },
+        {
+          "day": 6,
+          "date": "2026-03-21",
+          "weekday": "六",
+          "category": "教學導向",
+          "title": "Python AI開發入門：3小時掌握機器學習基礎",
+          "keywords": [
+            "Python",
+            "機器學習",
+            "入門"
+          ],
+          "search_volume": "中",
+          "seo_score": 55,
+          "status": "pending",
+          "image_used": null,
+          "published_at": null,
+          "wordpress_id": null
+        },
+        {
+          "day": 7,
+          "date": "2026-03-22",
+          "weekday": "日",
+          "category": "高搜尋量",
+          "title": "ChatGPT-5 正式發布！功能全解析與使用教學",
+          "keywords": [
+            "ChatGPT-5",
+            "AI聊天",
+            "OpenAI"
+          ],
+          "search_volume": "高",
+          "seo_score": 65,
+          "status": "pending",
+          "image_used": null,
+          "published_at": null,
+          "wordpress_id": null
+        }
+      ]
+    },
+    {
+      "created_at": "2026-03-15T21:01:07.174242",
+      "week_start": "2026-03-16",
+      "week_end": "2026-03-22",
+      "status": "planned",
+      "custom": true,
+      "articles": [
+        {
+          "day": 1,
+          "date": "2026-03-16",
+          "weekday": "一",
+          "category": "AI新知",
+          "title": "【ClawHub 专區】如何开发你的第一个 OpenClaw Skill：从想法到上架完整流程",
+          "keywords": [
+            "AI",
+            "科技"
+          ],
+          "status": "pending",
+          "image_used": null,
+          "published_at": null
+        },
+        {
+          "day": 2,
+          "date": "2026-03-17",
+          "weekday": "二",
+          "category": "AI新知",
+          "title": "【OpenClaw 专區】OpenClaw 架构解密：Gateway、Node、Session 如何协同工作",
+          "keywords": [
+            "AI",
+            "科技"
+          ],
+          "status": "pending",
+          "image_used": null,
+          "published_at": null
+        },
+        {
+          "day": 3,
+          "date": "2026-03-18",
+          "weekday": "三",
+          "category": "AI工具",
+          "title": "【Claude Code 专區】用 Claude Code 重构 10 万行代码项目：实战案例与经验",
+          "keywords": [
+            "Claude"
+          ],
+          "status": "pending",
+          "image_used": null,
+          "published_at": null
+        },
+        {
+          "day": 4,
+          "date": "2026-03-19",
+          "weekday": "四",
+          "category": "AI新知",
+          "title": "【ClawHub 专區】企业级 Skills 开发：安全、权限、版本控制最佳实践",
+          "keywords": [
+            "AI",
+            "科技"
+          ],
+          "status": "pending",
+          "image_used": null,
+          "published_at": null
+        },
+        {
+          "day": 5,
+          "date": "2026-03-20",
+          "weekday": "五",
+          "category": "AI教學",
+          "title": "【OpenClaw 专區】自建 OpenClaw 私有部署：从 0 到生产环境完整指南",
+          "keywords": [
+            "AI",
+            "科技"
+          ],
+          "status": "pending",
+          "image_used": null,
+          "published_at": null
+        },
+        {
+          "day": 6,
+          "date": "2026-03-21",
+          "weekday": "六",
+          "category": "AI工具",
+          "title": "【Claude Code 专區】Spec Kit 规范驱动开发：让 AI 自动完成大型项目",
+          "keywords": [
+            "AI",
+            "Claude"
+          ],
+          "status": "pending",
+          "image_used": null,
+          "published_at": null
+        },
+        {
+          "day": 7,
+          "date": "2026-03-22",
+          "weekday": "日",
+          "category": "AI工具",
+          "title": "【OpenClaw 生态】OpenClaw + Claude Code：构建下一代 AI 自动化工作流",
+          "keywords": [
+            "AI",
+            "Claude"
+          ],
+          "status": "pending",
+          "image_used": null,
+          "published_at": null
+        }
+      ]
+    }
+  ],
+  "used_topics": [
+    "2025年AI產業趨勢預測",
+    "ChatGPT提示詞大全：50個實用指令模板",
+    "ChatGPT vs Claude vs Gemini：2025年最強AI助手比較",
+    "Python AI開發入門",
+    "Python AI開發入門：3小時掌握機器學習基礎",
+    "AI在醫療診斷的應用",
+    "ChatGPT-5 正式發布！功能全解析與使用教學",
+    "Claude 4.5 實測：程式開發神器",
+    "ChatGPT-5 新功能完整解析",
+    "2025年AI產業趨勢預測：這5個領域將爆發成長",
+    "零基礎學習Prompt Engineering：10個實用技巧",
+    "零基礎學習Prompt Engineering",
+    "AI圖片生成完全指南：Stable Diffusion vs Midjourney",
+    "Agentic AI 代理型人工智慧"
+  ]
+}
